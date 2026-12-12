@@ -1,0 +1,4 @@
+import React from 'react';
+import {groups,cats,products,money,links} from '../data/catalog.js';
+import {Pic,Upload} from '../components/Media.jsx';
+export default function Account({page,go,cat,K,q,Q,sort,J,photo,F,result,R,selected,I,size,Z,cart,C,wish,W,closet,D,plans,P,polls,V,orders,O,user,U,add,toggle,total,link,cards,form,input,choose,p}){return <><h1>{page==='Register'?'Create account':'Your account'}</h1>{user?<div className="tile">Hello, {user.Name||user.Email}<button onClick={()=>U(null)}>Sign out</button></div>:form(<>{page==='Register'&&input('Name')}{input('Email','email')}<label>Password<input type="password" minLength="6" required/></label><small>Demo profile only. No real authentication.</small></>,f=>{U(f);go('Login')},'Continue')}{link(page==='Register'?'Login':'Register')}</>;}

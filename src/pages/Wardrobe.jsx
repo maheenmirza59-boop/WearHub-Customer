@@ -1,0 +1,4 @@
+import React from 'react';
+import {groups,cats,products,money,links} from '../data/catalog.js';
+import {Pic,Upload} from '../components/Media.jsx';
+export default function Wardrobe({page,go,cat,K,q,Q,sort,J,photo,F,result,R,selected,I,size,Z,cart,C,wish,W,closet,D,plans,P,polls,V,orders,O,user,U,add,toggle,total,link,cards,form,input,choose,p}){return <><h1>Digital wardrobe</h1>{form(<>{input('Name')}<Upload onChange={F}/>{photo&&<div className="thumb"><Pic file={photo} label="Preview"/></div>}</>,f=>{if(!photo)return;D(a=>[...a,{name:f.Name,img:photo,id:Date.now()}]);F('')},'Save clothing item')}<div className="grid">{closet.slice(-10).map(p=><article key={p.id}><Pic file={p.img} label={p.name}/><h3>{p.name}</h3><button onClick={()=>D(a=>a.filter(x=>x.id!==p.id))}>Remove</button></article>)}</div><button onClick={()=>go('Planner')}>Plan an outfit</button></>;}

@@ -1,0 +1,4 @@
+import React from 'react';
+import {groups,cats,products,money,links} from '../data/catalog.js';
+import {Pic,Upload} from '../components/Media.jsx';
+export default function AskFriend({page,go,cat,K,q,Q,sort,J,photo,F,result,R,selected,I,size,Z,cart,C,wish,W,closet,D,plans,P,polls,V,orders,O,user,U,add,toggle,total,link,cards,form,input,choose,p}){return <><h1>Ask a friend</h1><p>Local demo polls; live sharing requires a server.</p>{form(<>{input('Question')}{choose('Option A')}{choose('Option B')}</>,f=>V(a=>[...a,{...f,id:Date.now(),vote:null}]),'Create poll')}{polls.map(p=><div className="tile" key={p.id}><h3>{p.Question}</h3><div className="three">{['Option A','Option B'].map(k=>{const item=products.find(x=>x.id===p[k]);return <div key={k}><Pic file={item.img} label={item.name}/><button disabled={!!p.vote} onClick={()=>V(a=>a.map(x=>x.id===p.id?{...x,vote:k}:x))}>{item.name} · {p.vote===k?1:0} votes</button></div>})}</div></div>)}</>;}
